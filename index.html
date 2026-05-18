@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sports Tournament Manager | Local</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🏅 SPORT TOURNAMENT MANAGER</h1>
+            <button id="darkModeBtn">🌙 Dark Mode</button>
+        </div>
+
+        <div class="card">
+            <h3>➕ Add Teams</h3>
+            <input type="text" id="teamNameInput" placeholder="Team name">
+            <button id="addTeamBtn">Add Team</button>
+            <div id="teamsList" class="teams-list"></div>
+        </div>
+
+        <div class="card">
+            <select id="tournamentType">
+                <option value="knockout">🥊 Knockout</option>
+                <option value="league">🔄 League</option>
+            </select>
+            <button id="generateBtn">Generate Tournament</button>
+            <button id="randomBtn">🎲 Random Results</button>
+            <button id="resetBtn">🗑 Reset</button>
+            <button id="saveLocalBtn">💾 Save to Browser</button>
+            <button id="loadLocalBtn">📂 Load from Browser</button>
+        </div>
+
+        <div class="card">
+            <h3>🏟️ Matches</h3>
+            <div id="tournamentView"></div>
+            <div id="winnerDisplay"></div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
